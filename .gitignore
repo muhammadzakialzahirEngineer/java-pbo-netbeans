@@ -1,0 +1,15 @@
+# Hasil build NetBeans / Ant
+**/build/
+**/dist/
+
+# Konfigurasi lokal (berisi path komputer pribadi)
+**/nbproject/private/
+
+# File kompilasi, arsip, dan log
+*.class
+*.jar
+*.zip
+*.log
+
+# Backup database
+bck*.sql
